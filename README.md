@@ -2,7 +2,7 @@
 
 **AI-Native Product Builder** based in **Belgrade, Serbia (CET · Fully Remote)** — taking ideas from problem framing to working MVPs, cloud automations, and early user testing without developer support.
 
-**[View Live Visual Portfolio →](https://6259mzds4r-cmyk.github.io/portfolio/)**
+**[View Live Visual Portfolio →](https://umutcakici.github.io/portfolio/)**
 
 ---
 
@@ -25,7 +25,7 @@
 
 ### Connect
 
-- **Visual Portfolio:** [6259mzds4r-cmyk.github.io/portfolio](https://6259mzds4r-cmyk.github.io/portfolio/)
+- **Visual Portfolio:** [umutcakici.github.io/portfolio](https://umutcakici.github.io/portfolio/)
 - **Live Product:** [popustomat.com](https://popustomat.com)
 - **LinkedIn:** [linkedin.com/in/umutxcakici](https://www.linkedin.com/in/umutxcakici)
 - **Email:** umutcakicix@outlook.com
