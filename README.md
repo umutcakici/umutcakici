@@ -1,24 +1,33 @@
-# Hi, I'm Umut Çakıcı 👋
+# Hi, I'm Umut Çakıcı
 
-Founder & indie product builder based in **Bursa, Turkey** — building practical, AI-powered consumer products across e-commerce, mobile health, nature tech, and stylized games.
+**AI-Native Product Builder** based in **Belgrade, Serbia (CET · Fully Remote)** — taking ideas from problem framing to working MVPs, cloud automations, and early user testing without developer support.
+
+**[View Live Visual Portfolio →](https://6259mzds4r-cmyk.github.io/portfolio/)**
 
 ---
 
-### 🚀 Active Products
+### Selected Products & Automations
 
-| Product | Description | Platform & Status |
+| Product | What It Does | Status |
 |---|---|---|
-| **[Popustomat](https://popustomat.com)** | AI-powered multilingual deal discovery & verified 30-day price-drop tracker serving **12 European markets** with automated daily audio/video briefings. | Web PWA · Telegram · Viber · YouTube · Instagram · TikTok (**Live**) |
-| **Sıhhiye** | Accessible medication reminder & official leaflet safety companion designed for seniors and families in Turkey. | iOS (TestFlight) · Android · Expo (**Closed Beta**) |
-| **Gljivar** | Regional wild-mushroom forecasting & observation network powered by live weather and biodiversity data (RS & TR). | Web & Mobile (**Working Beta**) |
-| **Gurbet** | Stylized 3D cozy village life game inspired by Northern Turkey's Black Sea heritage. | Godot 4 · 3D (**In Development**) |
+| **[Popustomat](https://popustomat.com)** · [@Popustomat_bot](https://t.me/Popustomat_bot) | Regional deal-discovery web platform & native Telegram Mini App; approved across multiple affiliate networks with automated Telegram, Viber & WhatsApp bots. | **Live · Early Testing** |
+| **Cloud Price-Tracking & Localization Engine** | Automated Google Cloud Run, BigQuery, and Vertex AI pipeline powering offer monitoring, historical price checks, and multilingual deal publishing under strict cost guardrails. | **Active Cloud Pipeline** |
+| **Sıhhiye** | Cross-platform consumer Health Tech mobile app (Expo React Native, offline-first) focused on zero-login onboarding, single-tap dose logging, and reliable reminders. | **Private TestFlight Beta · App Store Prep** |
 
 ---
 
-### 📬 Connect
-- 🌐 **Website:** [popustomat.com](https://popustomat.com)
-- ✉️ **Business:** hello@popustomat.com
-- 💼 **LinkedIn:** [Umut Çakıcı](https://www.linkedin.com/in/umut-%C3%A7ak%C4%B1c%C4%B1-795640452/)
-- 📺 **YouTube:** [@popustomat](https://www.youtube.com/@popustomat) · **Instagram:** [@popustomat](https://www.instagram.com/popustomat/)
+### AI-Native Build Workflow
 
-*(Source code for commercial and in-development products is kept in private repositories.)*
+- **Build & Orchestration:** Claude Code (primary build agent) · OpenAI Codex / GPT-6.3 (cross-review & optimization) · Gemini in Antigravity (planning & UI prototyping)
+- **Cloud & Mobile Stack:** Google Cloud Run · BigQuery · Vertex AI · Telegram Bot & Mini App API · Expo React Native · GitHub Pages · PostHog
+
+---
+
+### Connect
+
+- **Visual Portfolio:** [6259mzds4r-cmyk.github.io/portfolio](https://6259mzds4r-cmyk.github.io/portfolio/)
+- **Live Product:** [popustomat.com](https://popustomat.com)
+- **LinkedIn:** [linkedin.com/in/umutxcakici](https://www.linkedin.com/in/umutxcakici)
+- **Email:** umutcakicix@outlook.com
+
+*(Application source code for active commercial and pre-launch products is maintained in private repositories — reflected in my contribution activity below.)*
