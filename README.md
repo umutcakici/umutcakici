@@ -1,34 +1,31 @@
-# Hi, I'm Umut Çakıcı
+# Umut Çakıcı
 
-[English](README.md) · [Türkçe](README.tr.md) · [Live Visual Portfolio (EN)](https://umutcakici.github.io/portfolio/?lang=en) · [Canlı Portföy (TR)](https://umutcakici.github.io/portfolio/?lang=tr)
+[English](https://github.com/umutcakici/umutcakici/blob/main/README.md) · [Türkçe](https://github.com/umutcakici/umutcakici/blob/main/README.tr.md) · [View portfolio](https://umutcakici.github.io/portfolio/?lang=en)
 
-**AI-Native Product Builder & Civic Tech Maker** based in **Belgrade, Serbia (CET · Fully Remote)** — building offline-first public-interest tools, regional transparency platforms, and spend-capped cloud automations.
+**Product development & automation** · Belgrade, Serbia
+
+I design user flows and guide development with Claude Code, Codex and Gemini. I test the results myself and decide what ships.
+
+## [Popustomat](https://umutcakici.github.io/portfolio/?lang=en#popustomat)
+
+I built Popustomat to track prices in Serbia on the web and in Telegram. Shoppers can compare today’s price with the previous low and set a target.
+
+In one example, a headset dropped to 2,277 RSD from a previous low of 2,944 RSD.
+
+I automated price collection and product title translation. If a translation changes a model code or a unit, the original title stays in place. That keeps a 50 mm part from appearing as a 50 cm part.
+
+[Live site](https://popustomat.com/) · [Telegram Mini App](https://t.me/Popustomat_bot)
+
+## [Sıhhiye](https://umutcakici.github.io/portfolio/?lang=en#sihhiye)
+
+I designed Sıhhiye for older adults and their families to track medicines offline without an account. A search for one medicine can return several pack sizes. I added a check before scheduling a reminder. The user confirms the name and strength against the box in their hand.
+
+The mobile app is in private beta. The public repository includes the SQLite catalogue schema and a small text matching pilot. The pilot did not measure camera accuracy.
+
+[Open Core](https://github.com/umutcakici/sihhiye-open-core) · [SQLite schema](https://github.com/umutcakici/sihhiye-open-core/blob/main/schemas/medication_catalog_schema.sql) · [BİLGE 1B pilot](https://github.com/umutcakici/sihhiye-open-core/blob/main/benchmarks/bilge_1b_pilot_2026-12-14.md)
 
 ---
 
-### Featured Open-Source & Active Products
+[Email](mailto:umutcakicix@outlook.com) · [LinkedIn](https://www.linkedin.com/in/umutxcakici/) · [GitHub](https://github.com/umutcakici) · [Portfolio](https://umutcakici.github.io/portfolio/?lang=en)
 
-| Product | What It Does | Status & Evidence |
-|---|---|---|
-| **[Sıhhiye Open Core](https://github.com/umutcakici/sihhiye-open-core)** *(Health & Public Infra)* | Sovereign, offline-first medication safety & plain-language leaflet stack for adults aged 50–70+. Zero cloud, zero accounts, **Warm Matte-Ceramic 3D + WCAG AAA** UI, GPS-private duty pharmacy lookup, and local **TÜBİTAK BİLGE 1B** OCR verification (`100%` match / `0` false positives). | **Open Core Repo · TestFlight v1.2.2 (414/414 tests)** |
-| **[Popustomat](https://popustomat.com)** · [@Popustomat_bot](https://t.me/Popustomat_bot) | Regional deal-discovery web app & native Telegram Mini App tracking 43 stores and 16,147 products across 6 Balkan markets with cryptographic price evidence and automated channel bots. | **Live · Early Testing** |
-| **Cloud Price-Tracking & Localization Engine** | Automated Google Cloud Run, BigQuery, and Vertex AI pipeline powering offer monitoring, historical price checks, and multilingual deal publishing under strict spend caps. | **Active Cloud Pipeline** |
-
----
-
-### AI-Native Build Workflow
-
-- **Build & Sovereign Local AI:** Claude Code · OpenAI Codex · Gemini in Antigravity · Local **TÜBİTAK BİLGE 1B/9B** (`Bilge ile geliştirilmiştir — https://bilge.gov.tr/license`)
-- **Mobile, Privacy & Cloud Stack:** Expo React Native · Offline SQLite · WCAG AAA Accessibility · Google Cloud Run · BigQuery · Vertex AI · Telegram Bot & Mini App API · PostHog
-
----
-
-### Connect
-
-- **Visual Portfolio (EN / TR):** [umutcakici.github.io/portfolio](https://umutcakici.github.io/portfolio/)
-- **Open-Source Health Infrastructure:** [github.com/umutcakici/sihhiye-open-core](https://github.com/umutcakici/sihhiye-open-core)
-- **Live Consumer Platform:** [popustomat.com](https://popustomat.com)
-- **LinkedIn:** [linkedin.com/in/umutxcakici](https://www.linkedin.com/in/umutxcakici)
-- **Email:** umutcakicix@outlook.com
-
-*(Commercial and pre-launch application shells remain in private repositories; public specifications, schemas, and reproducible benchmarks are published openly in `sihhiye-open-core`.)*
+AI-assisted drafts, edited and checked. Built with Bilge — <https://bilge.gov.tr/license>

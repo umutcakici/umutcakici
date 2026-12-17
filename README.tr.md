@@ -1,26 +1,31 @@
-# Merhaba, ben Umut Çakıcı
+# Umut Çakıcı
 
-[English](README.md) · [Türkçe](README.tr.md) · [Canlı Görsel Portföy (TR)](https://umutcakici.github.io/portfolio/?lang=tr) · [Live Portfolio (EN)](https://umutcakici.github.io/portfolio/?lang=en)
+[English](https://github.com/umutcakici/umutcakici/blob/main/README.md) · [Türkçe](https://github.com/umutcakici/umutcakici/blob/main/README.tr.md) · [Portföyü aç](https://umutcakici.github.io/portfolio/?lang=tr)
 
-**Yapay Zekâ Odaklı Ürün Geliştirici** · **Belgrad, Sırbistan (CET · Uzaktan)** — 50–70 yaş arası kullanıcılar için çevrimdışı kamu yararı sağlık araçları, bölgesel fiyat şeffaflığı platformları ve harcama tavanlı bulut otomasyonları üretiyorum.
+**Ürün geliştirme ve otomasyon** · Belgrad, Sırbistan
+
+Kullanıcı akışlarını tasarlıyor, Claude Code, Codex ve Gemini ile geliştirmeyi yönlendiriyorum. Sonucu kendim deniyor ve neyin yayımlanacağına karar veriyorum.
+
+## [Popustomat](https://umutcakici.github.io/portfolio/?lang=tr#popustomat)
+
+Sırbistan’da web ve Telegram üzerinden fiyat takibi için Popustomat’ı geliştirdim. Kullanıcı bugünkü fiyatı önceki en düşük fiyatla karşılaştırıp bir hedef belirleyebiliyor.
+
+Örneğin bir kulaklığın önceki en düşük fiyatı 2.944 dinardı. Son kayıtta 2.277 dinara düştü.
+
+Fiyat toplamayı ve ürün başlıklarının çevirisini otomatikleştirdim. Çeviri model kodunu ya da ölçü birimini değiştirirse özgün başlık kalıyor. Böylece 50 mm’lik bir parça 50 cm diye görünmüyor.
+
+[Canlı site](https://popustomat.com/) · [Telegram Mini Uygulaması](https://t.me/Popustomat_bot)
+
+## [Sıhhiye](https://umutcakici.github.io/portfolio/?lang=tr#sihhiye)
+
+Sıhhiye’yi ileri yaştaki kişilerin ve ailelerinin hesap açmadan, çevrimdışı ilaç takibi yapabilmesi için tasarladım. Aynı ilacı arayınca farklı boylarda kutular çıkabiliyor. Bu yüzden saat seçiminden önce bir kontrol ekledim. Kullanıcı, adı ve dozu elindeki kutuyla karşılaştırıp onaylıyor.
+
+Mobil uygulama kapalı betada. Açık depoda SQLite katalog şeması ve küçük bir metin eşleştirme pilotu var. Pilot, kamerayla tanıma başarısını ölçmedi.
+
+[Open Core](https://github.com/umutcakici/sihhiye-open-core) · [SQLite şeması](https://github.com/umutcakici/sihhiye-open-core/blob/main/schemas/medication_catalog_schema.sql) · [BİLGE 1B pilotu](https://github.com/umutcakici/sihhiye-open-core/blob/main/benchmarks/bilge_1b_pilot_2026-12-14.md)
 
 ---
 
-### Öne Çıkan Açık Kaynak ve Aktif Ürünler
+[E-posta](mailto:umutcakicix@outlook.com) · [LinkedIn](https://www.linkedin.com/in/umutxcakici/) · [GitHub](https://github.com/umutcakici) · [Portföy](https://umutcakici.github.io/portfolio/?lang=tr)
 
-| Ürün | Ne Yapar? | Durum ve Kanıt |
-|---|---|---|
-| **[Sıhhiye Open Core](https://github.com/umutcakici/sihhiye-open-core/blob/main/README.tr.md)** *(Sağlık & Kamu Altyapısı)* | 50–70 yaş arası kullanıcılar ve çok dilli aileler için çevrimdışı, sıfır-bulut ilaç güvenliği ve sade prospektüs altyapısı. **Sıcak Mat-Seramik 3B + WCAG AAA** arayüz, GPS-gizli nöbetçi eczane ve yerel **TÜBİTAK BİLGE 1B** OCR doğrulama (`%100` eşleşme / `0` yanlış pozitif). | **Açık Kaynak Repo · TestFlight v1.2.2 (414/414 test)** |
-| **[Popustomat](https://popustomat.com)** · [@Popustomat_bot](https://t.me/Popustomat_bot) | 6 Balkan pazarında 43 mağaza ve 16.147 ürünü şifreli fiyat kanıtlarıyla izleyen bölgesel fırsat platformu ve Telegram Mini App. | **Canlı · Erken Test** |
-| **Bulut Fiyat Takibi ve Çok Dilli Yayın Hattı** | Katı maliyet tavanları altında çalışan Google Cloud Run, BigQuery, Vertex AI ve Telegram/Viber/WhatsApp bot otomasyonu. | **Aktif Bulut Hattı** |
-
----
-
-### İletişim
-
-- **Görsel Portföy (TR / EN):** [umutcakici.github.io/portfolio/?lang=tr](https://umutcakici.github.io/portfolio/?lang=tr)
-- **Açık Kaynak Sağlık Altyapısı:** [github.com/umutcakici/sihhiye-open-core](https://github.com/umutcakici/sihhiye-open-core/blob/main/README.tr.md)
-- **LinkedIn:** [linkedin.com/in/umutxcakici](https://www.linkedin.com/in/umutxcakici)
-- **E-posta:** umutcakicix@outlook.com
-
-*Atıf:* `Bilge ile geliştirilmiştir — https://bilge.gov.tr/license`
+Yapay zekâ desteğiyle yazılan taslaklar düzenlendi ve kontrol edildi. Bilge ile geliştirilmiştir — <https://bilge.gov.tr/license>
